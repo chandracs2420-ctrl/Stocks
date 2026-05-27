@@ -1,0 +1,42 @@
+2026-05-26T18:00:18.627-04:00  INFO 12448 --- [stocks] [main] com.example.stocks.StocksApplication     : Starting StocksApplication using Java 26 with PID 12448 (C:\Java classes\stocks\stocks\target\classes started by user in C:\Java classes\stocks)
+2026-05-26T18:00:18.633-04:00  INFO 12448 --- [stocks] [main] com.example.stocks.StocksApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-05-26T18:00:20.240-04:00  INFO 12448 --- [stocks] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-26T18:00:20.340-04:00  INFO 12448 --- [stocks] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 84 ms. Found 4 JPA repository interfaces.
+2026-05-26T18:00:20.950-04:00  INFO 12448 --- [stocks] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-26T18:00:20.967-04:00  INFO 12448 --- [stocks] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-26T18:00:20.968-04:00  INFO 12448 --- [stocks] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-26T18:00:21.046-04:00  INFO 12448 --- [stocks] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2308 ms
+2026-05-26T18:00:21.276-04:00  INFO 12448 --- [stocks] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-26T18:00:21.374-04:00  INFO 12448 --- [stocks] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-26T18:00:21.991-04:00  INFO 12448 --- [stocks] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-26T18:00:22.034-04:00  INFO 12448 --- [stocks] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-26T18:00:22.385-04:00  INFO 12448 --- [stocks] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7d8f2eec
+2026-05-26T18:00:22.388-04:00  INFO 12448 --- [stocks] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-26T18:00:22.676-04:00  INFO 12448 --- [stocks] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://endeavourtech.ddns.net:50271/StocksDB]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 15.5
+	Default catalog/schema: StocksDB/unknown
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-26T18:00:24.211-04:00  INFO 12448 --- [stocks] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-26T18:00:25.174-04:00  INFO 12448 --- [stocks] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-26T18:00:25.287-04:00  INFO 12448 --- [stocks] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-26T18:00:25.617-04:00  INFO 12448 --- [stocks] [main] c.e.s.C.StockFundamentalController       : executing
+2026-05-26T18:00:25.911-04:00  WARN 12448 --- [stocks] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-26T18:00:26.525-04:00  INFO 12448 --- [stocks] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-26T18:00:26.535-04:00  INFO 12448 --- [stocks] [main] com.example.stocks.StocksApplication     : Started StocksApplication in 8.77 seconds (process running for 9.616)
+2026-05-26T18:00:26.540-04:00  WARN 12448 --- [stocks] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-26T18:00:26.540-04:00  WARN 12448 --- [stocks] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-26T18:32:48.859-04:00  WARN 12448 --- [stocks] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m56s325ms54µs800ns).
+2026-05-26T19:00:22.859-04:00  WARN 12448 --- [stocks] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m33s957ms12µs200ns).
+2026-05-26T19:18:29.376-04:00  INFO 12448 --- [stocks] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-26T19:18:29.383-04:00  INFO 12448 --- [stocks] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-26T19:18:29.390-04:00  INFO 12448 --- [stocks] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-26T19:18:29.398-04:00  INFO 12448 --- [stocks] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-26T19:18:29.404-04:00  INFO 12448 --- [stocks] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
